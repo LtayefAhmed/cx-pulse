@@ -1,0 +1,11 @@
+# Python 3.12.16
+--extra-index-url https://download.pytorch.org/whl/cpu
+boto3==1.40.45
+catboost==1.2.10
+lightgbm==4.7.0
+numpy==2.2.6
+pandas==2.2.3
+pyarrow==20.0.0
+scikit-learn==1.7.0
+scipy==1.18.1
+torch==2.15.0+cpu

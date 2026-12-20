@@ -1,0 +1,9 @@
+numpy
+pandas==2.2.3
+pyarrow
+duckdb==1.4.1
+boto3
+scikit-learn
+lightgbm==4.7.0
+catboost==1.2.10
+torch==2.8.0

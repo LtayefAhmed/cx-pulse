@@ -1,0 +1,85 @@
+# ---- Competition data: never committed (hackathon confidentiality rules) ----
+store/
+submissions/
+data/
+cache/
+mock_data/
+*.csv
+*.csv.gz
+*.parquet
+*.feather
+*.pkl
+*.joblib
+*.lgb
+*.cbm
+*.npy
+*.npz
+*.duckdb
+*.db
+*.sqlite
+
+# ---- Organizers' material: not ours to republish ----
+/reference/
+/rules.md
+/tasks (1).md
+/task-*.md
+/data.md
+/dictionnaire.md
+/web-app.md
+/getting-started.md
+
+# ---- Superseded copies and scratch ----
+/app/
+/app-next/
+/dist_before_fix/
+/src/
+/scripts/
+/work/*
+!/work/ahmed/
+/work/ahmed/*
+!/work/ahmed/release/
+/work/ahmed/release/T1_code_v17/
+!/work/ahmed/t2/
+/work/ahmed/t2/*
+!/work/ahmed/t2/release/
+pitch/
+jury_guides/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+.venv-*/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+*.egg-info/
+
+# ---- Node ----
+node_modules/
+dist/
+*.tsbuildinfo
+
+# ---- Secrets / local config ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+.aws/
+
+# ---- Editors / OS / logs ----
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*
+*.log
+
+# ---- Not published ----
+/notebooks/
+/work/ahmed/t2/release/build.py
+/work/ahmed/t2/release/cmp.py
+/work/ahmed/t2/release/tail_check.sh
+.cx-data/

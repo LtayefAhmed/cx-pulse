@@ -1,0 +1,11 @@
+boto3==1.40.45
+duckdb==1.4.1
+fastapi==0.168.0
+lightgbm==4.7.0
+numpy==2.2.6
+orjson==3.13.0
+pandas==2.2.3
+pyarrow==20.0.0
+scikit-learn==1.7.0
+shapely==2.2.0
+uvicorn[standard]==0.56.0

@@ -1,0 +1,33 @@
+{
+  "t3": {
+    "file": "t3_v22_1_maxbox_refit.csv",
+    "public": {
+      "pearson": 0.6818,
+      "spearman": 0.6778
+    },
+    "mobile": {
+      "base": 40,
+      "quiet": 55,
+      "c_nov": 10,
+      "c_oct": 20
+    },
+    "maxbox": {
+      "base": 30,
+      "late": 60,
+      "c_any": 40
+    },
+    "quiet_days": 5
+  },
+  "t1": {
+    "file": "t1_clean_v15.csv",
+    "public_pr_auc": 0.5663,
+    "validation_pr_auc": 0.5321,
+    "note": "aucune donnée postérieure au 30 septembre 2026 pour les clients notés"
+  },
+  "t2": {
+    "file": "t2_v8_more_seeds.csv",
+    "public_f1": 0.4056,
+    "note": "score public de ce fichier (0,4059 pour la version précédente, même recette)",
+    "data": "utilise notamment les autres contacts du client enregistrés à la même seconde que le contact à classer"
+  }
+}

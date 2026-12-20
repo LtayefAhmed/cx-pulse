@@ -1,0 +1,13 @@
+# Notebook and model dependencies. The app has its own pinned list in app-v3/requirements.txt.
+# python -m pip install -r requirements.txt
+duckdb>=1.1
+pandas>=2.2
+pyarrow>=17
+numpy
+scikit-learn
+lightgbm
+catboost
+shap
+boto3
+fastapi
+uvicorn[standard]

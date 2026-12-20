@@ -1,0 +1,6 @@
+data/
+mock_data/
+node_modules/
+__pycache__/
+.venv/
+*.log

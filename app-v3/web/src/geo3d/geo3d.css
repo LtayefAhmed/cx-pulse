@@ -1,0 +1,26 @@
+.g3 .g3-map { position: absolute; inset: 0; background: #0c0c0c; }
+.g3 .maplibregl-canvas { outline-offset: -3px; }
+.g3 .stage::after { height: 70px; }
+.g3-legend { position: absolute; left: 20px; bottom: 34px; width: 196px; z-index: 21; padding: 10px 12px; background: rgb(0 0 0 / 0.78); color: #d6d6d6; font-size: 0.82rem; pointer-events: none; }
+.g3-legend b { display: block; color: #fff; font-size: 0.92rem; line-height: 1.2; }
+.g3-legend em { display: block; font-style: normal; margin: 2px 0 7px; }
+.g3-legend li { display: flex; gap: 8px; align-items: center; line-height: 1.55; font-variant-numeric: tabular-nums; }
+.g3-legend i { width: 16px; height: 12px; flex: none; }
+.g3-attr { position: absolute; right: 12px; bottom: 8px; z-index: 22; color: #c4c4c4; font-size: 0.74rem; }
+.g3-attr a { color: inherit; }
+.g3-replay { position: absolute; left: 236px; right: 20px; bottom: 34px; max-width: 520px; z-index: 22; display: flex; align-items: center; gap: 12px; padding: 8px 14px 8px 8px; background: rgb(0 0 0 / 0.78); }
+.g3-replay button { width: 38px; height: 38px; display: grid; place-items: center; background: var(--or); color: #000; }
+.g3-replay input { flex: 1; min-width: 0; accent-color: var(--or); }
+.g3-replay b { width: 5.6em; }
+.g3 .g3-tip { position: absolute; z-index: 30; }
+@media (max-width: 780px) {
+  .g3 .stage::after { height: 130px; }
+  .g3 .layers { bottom: 26px; }
+  .g3-legend { left: 12px; right: 12px; bottom: 74px; width: auto; padding: 6px 8px; font-size: 0.7rem; }
+  .g3-legend b, .g3-legend em { display: inline; font-size: 0.76rem; margin: 0 6px 0 0; }
+  .g3-legend ul { display: flex; flex-wrap: wrap; gap: 0 9px; }
+  .g3-legend li { gap: 4px; }
+  .g3-legend i { width: 10px; height: 10px; }
+  .g3-replay { left: 12px; right: 12px; bottom: 140px; padding: 4px 10px 4px 4px; }
+  .g3-attr { bottom: 5px; font-size: 0.66rem; }
+}
