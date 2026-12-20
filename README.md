@@ -6,11 +6,11 @@ Built in 22 hours by team **Borntowin** at the **Orange AI Hackathon, TSYP 2026*
 
 ## Demo
 
-> Video: https://youtu.be/VIDEO_ID (4 minutes, recorded on fictional data)
+**[Watch the story and demo video (Google Drive)](https://drive.google.com/file/d/1lb6m6FDKjp4NeIkOwgco-WZK1u1FHKuA/view?usp=sharing)**
 
 ## The problem
 
-A telecom operator sees its customers through separate windows: billing, complaints, network KPIs, session quality.
+Orange Tunisia sees its customers through separate windows: billing, complaints, network KPIs, session quality.
 Customer service, network, marketing and management each look at one of them. Nobody sees in one place which
 customers have a bad experience, whether the network is the cause, who is likely to leave, and which action would
 help most.
